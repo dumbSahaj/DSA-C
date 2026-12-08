@@ -12,9 +12,10 @@
 
 - now fill the index with the new element 
 
-- three inputs 
+- four inputs 
     - arr elements
     - new num
+    - size
     - postion (not index) 
 
 - A function can be created where if postion not given then insert at beginning 
@@ -26,3 +27,16 @@
 
 [View C Implementation for Insertion Function](./file.c#L17-L44)
 
+## Deletion 
+
+- three inputs 
+    - arr elements
+    - postion (not index)
+    - size
+
+- from postion - 1 start shifting till size - 1
+
+- update size of array 
+
+
+[View C Implementation for Insertion Function](./file.c#L45-L69)

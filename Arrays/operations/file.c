@@ -42,7 +42,32 @@ void Insert(){
     }
 }
 
+void deletion() {
+    int a[50],size,pos,new;
+    printf("Enter the size of the array: ");
+    scanf("%d",&size); 
+    printf("Enter the elements of the array: ");
+    for(int i=0;i<size;i++) {
+        scanf("%d",&a[i]);
+    }
+    printf("Enter the position of the element you want to delete: ");
+    scanf("%d",&pos);
+    if (pos<=0 || pos>size) {
+        printf("Invalid position!\n");
+        return;
+    }
+    else {
+        for (int i = pos-1; i < size-1; i++) {
+            a[i] = a[i+1];
+        }
+        size--;
+        for(int i=0;i<size;i++) {
+            printf("%d ",a[i]);
+        }
+    }
+}
+
 int main() {
-    Insert();
+    deletion();
     return 0;
 }
