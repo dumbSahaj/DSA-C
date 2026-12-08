@@ -39,4 +39,32 @@
 - update size of array 
 
 
-[View C Implementation for Insertion Function](./file.c#L45-L69)
+[View C Implementation for Deletion Function](./file.c#L45-L69)
+
+# Pointers 
+
+- pointer stores address to another variabale 
+
+- datatype *variablethatwouldstoreaddress;
+    int *p;
+
+    this doesn't mean datatype of pointer is int p is pointing towards a vaiable with datatype int
+
+- pointers are hexadecimal 
+
+- \* is used for dereferencing
+
+- & address of operator 
+
+```
+int b = 10;
+int *p;
+p = &b;
+```
+
+here
+-    b = 10\
+-    *p = 10\
+-    &b = address(eg -200)\
+-    p = = address(eg -200)\
+
