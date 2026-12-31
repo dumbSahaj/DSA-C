@@ -12,6 +12,8 @@ in which first element of pair can be any data type (int,string,bool..etc) amd s
 
 [initialising a node with struct](./file.c#L3-L9)
 
+                                
+
 ## Single ll linked list 
 
 - contains a head pointer which stores first pairs add 

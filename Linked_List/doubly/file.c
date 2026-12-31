@@ -2,9 +2,9 @@
 
 struct node
 {
+    struct node * prev;
     int a;
     struct node *next;
-    
 };
 
 

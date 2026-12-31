@@ -5,3 +5,4 @@
     - data: actual data
     - ptr 2: for next node
 
+[initialising a node with struct](./file.c#L3-L9)
