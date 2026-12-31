@@ -1,5 +1,5 @@
 # DATA STRUCTURE
-
+Base + (i)*(Size of data type) 
 ## Data
 
 - Raw
@@ -25,7 +25,7 @@
 
 - Fixed Size
 - Formula for address 
-    - Base + (i)*(Size of data type) 
+    - 
         - Base -> arr.start
         - i -> index
         - size of datatype ( int -> 4 )
